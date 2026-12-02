@@ -1,0 +1,16 @@
+🚀 Initializing Z-AI SDK...
+🎨 Editing image: "Склад запасных частей промышленных насосов. Перекрась крупные металлические детали и крыльчатки насосов на стеллажах в фирменный оранжевый цвет с серыми акцентами. Убери все логотипы и надписи Warman. Чистый аккуратный склад запчастей, фотореалистично, сохрани композицию и перспективу."
+📐 Size: 864x1152
+Failed to make image edit request: 307 |                 headers: headers,
+308 |                 body: JSON.stringify(requestBody),
+309 |             });
+310 |             if (!response.ok) {
+311 |                 const errorBody = await response.text();
+312 |                 throw new Error(`API request failed with status ${response.status}: ${errorBody}`);
+                                ^
+error: API request failed with status 400: {"error":{"code":"1210","message":"API 调用参数有误，请检查文档。request body invalid: image_to_image task must provide images"}}
+      at createImageEdit (/home/z/.bun/install/global/node_modules/z-ai-web-dev-sdk/dist/index.js:312:27)
+      at async handleImageEdit (/home/z/.bun/install/global/node_modules/z-ai-web-dev-sdk/dist/cli.js:781:54)
+      at async main (/home/z/.bun/install/global/node_modules/z-ai-web-dev-sdk/dist/cli.js:1080:23)
+
+❌ Error: API request failed with status 400: {"error":{"code":"1210","message":"API 调用参数有误，请检查文档。request body invalid: image_to_image task must provide images"}}
